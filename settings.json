@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "copperarena212.mcsh.gg",
-    "port": 25565,
+    "ip": "sg-sgp06.altare.global",
+    "port": sg-sgp06.altare.global:25460,
     "version": "1.21.11",
     "try-creative": false
   },
